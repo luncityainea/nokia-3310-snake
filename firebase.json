@@ -1,0 +1,14 @@
+{
+  "hosting": {
+    "site": "nokia3310-snake",
+    "public": ".",
+    "ignore": [
+      "firebase.json",
+      ".firebaserc",
+      ".git/**",
+      ".github/**",
+      "README.md",
+      "**/.*"
+    ]
+  }
+}
